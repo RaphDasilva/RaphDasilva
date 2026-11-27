@@ -14,24 +14,24 @@ Hi, I'm Raphael Okolo!
 </p>
 <br/>
 <p align="center">
-	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=F7855B&width=435&lines=Full-Stack+Software+Developer+;JavaScript+with+a+love+for+React+;Love+playing+with+photoshop;Open+to+new+opportunities." alt="Typing SVG" /></a>
+	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=F7855B&width=435&lines=Search+Quality+Evaluator;Full-Stack+Developer+(JavaScript,+React,+Rails);Love+playing+with+photoshop;Open+to+new+opportunities." alt="Typing SVG" /></a>
   </p>
 
 <hr>
 
 <pre>
-💻 I am a front-end developer
+💻 Search quality evaluator and full-stack developer
 📚 I am from Nigeria.
-🔭 Working on React, and Redux
-🌟 Main languages: JavaScript, React, Redux, HTML/CSS,
-🚩 Interested in Front-end development" 
-🤔 I’m currently open for: <b>An Intern</b> or a new <b>job opportunity</b>, this is <a href="#" target="_blank">MY RESUME.</a>
+🔭 Evaluating search and AI output for relevance, accuracy and quality
+🌟 Main languages: JavaScript, React, Redux, Ruby on Rails, PostgreSQL, HTML/CSS
+🚩 Interested in AI evaluation work and full-stack development
+🤔 I’m currently open for: remote <b>contract work</b> and new <b>job opportunities</b>.
 </pre>
 <hr>
 
 ## 🤝 Connect with me
 <p align="center">
-	<a href="mailto:dasilvaz2017@gmail.com"><img img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
+	<a href="mailto:okolonnaemeka2017@gmail.com"><img img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
 	<a href="https://www.linkedin.com/in/raphael-okolo-480012227/"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 	<a href="https://github.com/RaphDasilva/"><img src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
