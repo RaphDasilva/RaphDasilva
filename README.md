@@ -14,17 +14,17 @@ Hi, I'm Raphael Okolo!
 </p>
 <br/>
 <p align="center">
-	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=F7855B&width=435&lines=Search+Quality+Evaluator;Full-Stack+Developer+(JavaScript,+React,+Rails);Love+playing+with+photoshop;Open+to+new+opportunities." alt="Typing SVG" /></a>
+	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=F7855B&width=435&lines=Search+Quality+Evaluator;AI+Automation+Builder+(Claude+Code);Love+playing+with+photoshop;Open+to+new+opportunities." alt="Typing SVG" /></a>
   </p>
 
 <hr>
 
 <pre>
-💻 Search quality evaluator and full-stack developer
+💻 Search quality evaluator and AI automation builder
 📚 I am from Nigeria.
-🔭 Evaluating search and AI output for relevance, accuracy and quality
-🌟 Main languages: JavaScript, React, Redux, Ruby on Rails, PostgreSQL, HTML/CSS
-🚩 Interested in AI evaluation work and full-stack development
+🔭 Building AI automation systems and agents with Claude Code at LVD Labs
+🌟 Main work: search and AI output evaluation, AI agent workflows, prompt writing
+🌱 Currently learning n8n
 🤔 I’m currently open for: remote <b>contract work</b> and new <b>job opportunities</b>.
 </pre>
 <hr>
